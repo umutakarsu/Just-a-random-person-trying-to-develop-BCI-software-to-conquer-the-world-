@@ -1,6 +1,6 @@
 # BCI Decoding Lab
 
-Building toward an open infrastructure layer for brain-computer interfaces — the way Hugging Face built Transformers for NLP.
+Building toward an open infrastructure layer for brain-computer interfaces 
 
 ## Why this exists
 
