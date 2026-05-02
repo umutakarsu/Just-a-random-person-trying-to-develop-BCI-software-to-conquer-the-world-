@@ -16,7 +16,7 @@ I think there's room for an open, programmable software layer that works across 
 
 ## About me
 
-18, founder building [Gradway](link if you have it) — an AI-powered platform for international student counseling. Moving to Berlin in early 2027 to start university and pursue BCI research seriously. Long-term goal: build the software infrastructure that makes BCI accessible to developers, the way the cloud made software accessible.
+18, founder building a low tech product because I see an oppourtunity to do so and to help the people since a few have the ability to do so. Plan is to move to Berlin/SF in early 2027 to start university and pursue BCI research seriously. Long-term goal: build the software infrastructure that makes BCI accessible to developers/consumers, the way the cloud made software accessible.
 
 ## What's here so far
 
